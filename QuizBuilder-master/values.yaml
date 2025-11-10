@@ -1,0 +1,6 @@
+replicaCount: 2
+image:
+  repository: your-dockerhub-username/quiz-backend
+  tag: latest
+env:
+  datasourceUrl: jdbc:mysql://mysql-service:3306/quizdb
